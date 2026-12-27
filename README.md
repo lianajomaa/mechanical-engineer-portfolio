@@ -1,5 +1,7 @@
 # Mechanical Engineer Portfolio
 
+[![CI](https://github.com/lianajomaa/mechanical-engineer-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/lianajomaa/mechanical-engineer-portfolio/actions/workflows/ci.yml)
+
 A six-page portfolio built for a mechanical (MEP & BIM) engineer, delivered as a client project on a custom domain.
 
 **Live site:** https://www.waficabouhosh.com
